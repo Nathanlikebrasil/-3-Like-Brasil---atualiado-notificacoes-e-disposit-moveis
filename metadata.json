@@ -1,0 +1,8 @@
+{
+  "name": "#6 Like - Faltam poucas imagens",
+  "description": "Falta só algumas imagens",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
